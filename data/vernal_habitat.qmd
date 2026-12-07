@@ -1,0 +1,116 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis version="3.44.15-Solothurn">
+  <identifier>Envr_hab_ls_v3_4_vernalhabitat</identifier>
+  <parentidentifier></parentidentifier>
+  <language>ENG</language>
+  <type>dataset</type>
+  <title>NJDEP Species Based Habitat, Vernal Habitat, Version 3.4</title>
+  <abstract>In 2001, NJFW partnered with Rutgers University Center for Remote Sensing and Spatial Analysis (CRSSA) to develop a method for mapping potential vernal pools throughout New Jersey. Through an on-screen visual interpretation of digital orthophotography, CRSSA identified over 13,000 potential pools throughout the state. A subset of these pools was field verified and confirmed, with an 88% accuracy rate, to meet the physical characteristics to qualify as a vernal pool (Lathrop et al. 2005). In accordance with N.J.A.C. 7:7A-1.4, the term "vernal habitat" includes a vernal pool - or the area of ponding - plus any freshwater wetlands adjacent to the vernal pool. Vernal habitat areas mapped in the Landscape Project rely upon those data developed by the DEP and CRSSA to identify sites that should be field checked for possible identification as vernal habitats areas. DEP staff is in the process of field-verifying these pools. The Department also maps vernal habitat areas based upon on-the-ground assessment of sites not captured by the CRSSA mapping. The Landscape Project includes all of the CRSAA-identified sites, as well as sites identified by on-the-ground reconnaissance, categorized as either "potential vernal habitat areas" or "vernal habitat areas" as defined below: Potential vernal habitat area - These are areas identified by CRSSA as possibly containing a vernal pool that meets the criteria of a "vernal habitat" pursuant to N.J.A.C. 7:7A-1.4. These sites include sites that have been field inspected and have been found to meet the physical characteristics of a vernal habitat, but for which biological criteria have not yet been measured, as well as sites that have not been checked by DEP staff. Vernal habitat areas - These are areas that contain pools that have been field-verified by the Department and have been determined to meet both the physical and biological characteristics of a vernal habitat in accordance with N.J.A.C. 7:7A-1.4. All areas mapped as "potential vernal habitat areas" and "vernal habitat areas" are derived from a point location estimated to be the center of an individual vernal pool and include all areas within 300 meters of the point. Note that the occurrence area is not intended to suggest or correspond with any specific regulatory requirement. Rather, the area added around the point accounts for variations in the size of individual vernal pools, variations in the width of freshwater wetlands adjacent to the pool, plus adjacent habitats sufficient to include the estimated home range for vernal pool obligate species. If there is an overlap between areas mapped around two or more nearby points, the boundaries are conjoined to generate contiguous patches. If the resulting patch contains areas mapped as "vernal habitat area" and areas mapped as "potential vernal habitat areas," the entire patch is labeled as a "vernal habitat area."
+
+The Landscape Project was designed to provide users with peer-reviewed, scientifically sound information that transparently documents threatened and endangered species habitat. Landscape Project data are easily accessible and can be integrated with the planning, protection and land management programs of non-government organizations and private landowners and at every level of government- federal, state, county and municipal. Landscape maps and overlays provide a basis for proactive planning, such as the development of local habitat protection ordinances, zoning to protect critical wildlife areas, management guidelines for imperiled species conservation on public and private lands, and land acquisition projects. Most importantly, the information that is readily available in the Landscape Project can be used for planning purposes before any actions such as proposed development, resource extraction (e.g. timber harvests) or conservation measures occur. The maps help increase predictability for local planners, environmental commissions, and developers and help facilitate local land use decisions that appropriately site and balance development and habitat protection. The Landscape Project maps allow the regulated public to anticipate potential environmental regulation in an area and provide some level of assurance regarding areas where endangered, threatened or species of special concern are not likely to occur, affording predictability to the application and development process. Thus, Landscape Project maps can be used proactively by regulators, planners and the regulated public in order to minimize conflict and protect species. This minimizes time and money spent attempting to resolve after-the-fact endangered and threatened species issues.
+
+In 2001, NJFW partnered with Rutgers University Center for Remote Sensing and Spatial Analysis (CRSSA) to develop a method for mapping potential vernal pools throughout New Jersey. Through an on-screen visual interpretation of digital orthophotography, CRSSA identified over 13,000 potential pools throughout the state. A subset of these pools was field verified and confirmed, with an 88% accuracy rate, to meet the physical characteristics to qualify as a vernal pool (Lathrop et al. 2005). In accordance with N.J.A.C. 7:7A-1.4, the term "vernal habitat" includes a vernal pool - or the area of ponding - plus any freshwater wetlands adjacent to the vernal pool. Vernal habitat areas mapped in the Landscape Project rely upon those data developed by the DEP and CRSSA to identify sites that should be field checked for possible identification as vernal habitats areas. DEP staff is in the process of field-verifying these pools. The Department also maps vernal habitat areas based upon on-the-ground assessment of sites not captured by the CRSSA mapping. The Landscape Project includes all of the CRSAA-identified sites, as well as sites identified by on-the-ground reconnaissance, categorized as either "potential vernal habitat areas" or "vernal habitat areas" as defined below: Potential vernal habitat area - These are areas identified by CRSSA as possibly containing a vernal pool that meets the criteria of a "vernal habitat" pursuant to N.J.A.C. 7:7A-1.4. These sites include sites that have been field inspected and have been found to meet the physical characteristics of a vernal habitat, but for which biological criteria have not yet been measured, as well as sites that have not been checked by DEP staff. Vernal habitat areas - These are areas that contain pools that have been field-verified by the Department and have been determined to meet both the physical and biological characteristics of a vernal habitat in accordance with N.J.A.C. 7:7A-1.4. All areas mapped as "potential vernal habitat areas" and "vernal habitat areas" are derived from a point location estimated to be the center of an individual vernal pool and include all areas within 300 meters of the point. Note that the occurrence area is not intended to suggest or correspond with any specific regulatory requirement. Rather, the area added around the point accounts for variations in the size of individual vernal pools, variations in the width of freshwater wetlands adjacent to the pool, plus adjacent habitats sufficient to include the estimated home range for vernal pool obligate species. If there is an overlap between areas mapped around two or more nearby points, the boundaries are conjoined to generate contiguous patches. If the resulting patch contains areas mapped as "vernal habitat area" and areas mapped as "potential vernal habitat areas," the entire patch is labeled as a "vernal habitat area."
+
+The Landscape Project was designed to provide users with peer-reviewed, scientifically sound information that transparently documents threatened and endangered species habitat. Landscape Project data are easily accessible and can be integrated with the planning, protection and land management programs of non-government organizations and private landowners and at every level of government- federal, state, county and municipal. Landscape maps and overlays provide a basis for proactive planning, such as the development of local habitat protection ordinances, zoning to protect critical wildlife areas, management guidelines for imperiled species conservation on public and private lands, and land acquisition projects. Most importantly, the information that is readily available in the Landscape Project can be used for planning purposes before any actions such as proposed development, resource extraction (e.g. timber harvests) or conservation measures occur. The maps help increase predictability for local planners, environmental commissions, and developers and help facilitate local land use decisions that appropriately site and balance development and habitat protection. The Landscape Project maps allow the regulated public to anticipate potential environmental regulation in an area and provide some level of assurance regarding areas where endangered, threatened or species of special concern are not likely to occur, affording predictability to the application and development process. Thus, Landscape Project maps can be used proactively by regulators, planners and the regulated public in order to minimize conflict and protect species. This minimizes time and money spent attempting to resolve after-the-fact endangered and threatened species issues.</abstract>
+  <keywords vocabulary="Search keys">
+    <keyword>biota</keyword>
+    <keyword>Natural Resources</keyword>
+    <keyword>Ecology</keyword>
+    <keyword>Landscape</keyword>
+    <keyword>Ecosystem</keyword>
+    <keyword>Conservation</keyword>
+    <keyword>Exposure</keyword>
+    <keyword>Water</keyword>
+    <keyword>Marine</keyword>
+    <keyword>Environment</keyword>
+    <keyword>public</keyword>
+  </keywords>
+  <keywords vocabulary="gmd:topicCategory">
+    <keyword>Natural Resources</keyword>
+    <keyword> Ecology</keyword>
+    <keyword> Landscape</keyword>
+    <keyword> Ecosystem</keyword>
+    <keyword> Conservation</keyword>
+    <keyword> Exposure</keyword>
+    <keyword> Water</keyword>
+    <keyword> Marine</keyword>
+    <keyword> public</keyword>
+    <keyword>Natural Resources</keyword>
+    <keyword> Ecology</keyword>
+    <keyword> Landscape</keyword>
+    <keyword> Ecosystem</keyword>
+    <keyword> Conservation</keyword>
+    <keyword> Exposure</keyword>
+    <keyword> Water</keyword>
+    <keyword> Marine</keyword>
+    <keyword> public</keyword>
+  </keywords>
+  <contact>
+    <contactAddress>
+      <type>postal</type>
+      <address>1 Eldridge Road</address>
+      <city>Upper Freehold Township</city>
+      <administrativearea>NJ</administrativearea>
+      <postalcode>08691</postalcode>
+      <country>US</country>
+    </contactAddress>
+    <name>Office of Fish and Wildlife Information Systems</name>
+    <organization>New Jersey Department of Environmental Protection (NJDEP), Fish and Wildlife (FW), Office of Fish and Wildlife Information Systems </organization>
+    <position></position>
+    <voice>6092236060</voice>
+    <fax></fax>
+    <email>DFWgis@dep.nj.gov</email>
+    <role>Point of contact</role>
+  </contact>
+  <contact>
+    <contactAddress>
+      <type>mailing and physical</type>
+      <address>1 Eldridge Road</address>
+      <city>Upper Freehold Township, Robbinsville</city>
+      <administrativearea>NJ</administrativearea>
+      <postalcode>08691</postalcode>
+      <country></country>
+    </contactAddress>
+    <name>New Jersey Department of Environmental Protection (NJDEP), Fish and Wildlife (FW), Office of Fish and Wildlife Information Systems</name>
+    <organization>New Jersey Department of Environmental Protection (NJDEP), Fish and Wildlife (FW), Office of Fish and Wildlife Information Systems</organization>
+    <position></position>
+    <voice>609-223-6060</voice>
+    <fax>609-259-8155</fax>
+    <email>dfwgis@dep.nj.gov</email>
+    <role>Point of contact</role>
+  </contact>
+  <links/>
+  <history>Data source: The 2020 Land Use/Land Cover dataset is the fifth such data set that the NJDEP has produced. This latest update is based on photography captured in the spring of 2020. As with all previous layers, the 2020 data were produced by visually interpreting color infrared photography. Through this process, photo-interpreters examine each image, and based on their knowledge of photo signatures, classify the image into various land use/land cover categories. The classifications are converted into a land use/land cover GIS digital file, with each delineated polygon representing a distinct land use/land cover type.</history>
+  <dates>
+    <date value="2001-01-01T00:00:00" type="Created"/>
+    <date value="2024-12-02T00:00:00" type="Published"/>
+  </dates>
+  <fees></fees>
+  <constraints type="Limitations of use">This data set is a product of the Landscape Project, a pro-active, ecosystem-level approach to the long-term protection of imperiled and priority species and their important habitats in New Jersey. New Jersey Department of Environmental Protection (NJDEP) Data Distribution Agreement. The data provided herein are distributed subject to the following conditions and restrictions: NJDEP assumes no responsibility to maintain them in any manner or form and disclaims any duty or obligation to either maintain availability of or to update the data. Terms of Agreement 1. All data is provided, as is, without any representation or warranty of any kind, implied, expressed or statutory including, but not limited to, the warranties of non-infringement of third party rights, title, merchantability or fitness for a particular use, freedom from computer virus nor are any such warranties to be implied with respect to the digital data layers furnished hereunder. User is responsible for understanding the accuracy limitations of all digital data layers provided herein, as documented in the accompanying cross-reference files (see SUPPLEMENTAL INFORMATION). Any reproduction or manipulation of the above data must ensure that the coordinate reference system remains intact. 2. Digital data received from the NJDEP may not be reproduced or redistributed without all the metadata provided. 3. Any maps, publications, reports, or other documents produced as a result of this project that utilize this digital data will credit the NJDEP's Geographic Information System (GIS) as the source of the data with the following credit/disclaimer: "This (map/publication/report) was developed using New Jersey Department of Environmental Protection Geographic Information System digital data, but this secondary product has not been verified by NJDEP and is not state-authorized or endorsed." 4. NJDEP makes no warranty that digital data are free of Copyright or Trademark claims or other restrictions or limitations on free use or display. Making a copy of this data may be subject to the copyright of trademark laws.</constraints>
+  <constraints type="Access">None</constraints>
+  <rights>New Jersey Department of Environmental Protection (NJDEP), Fish and Wildlife (FW), Office of Fish and Wildlife Information Systems.</rights>
+  <rights>This data set is a product of the Landscape Project, a pro-active, ecosystem-level approach to the long-term protection of imperiled and priority species and their important habitats in New Jersey. New Jersey Department of Environmental Protection (NJDEP) Data Distribution Agreement. The data provided herein are distributed subject to the following conditions and restrictions: NJDEP assumes no responsibility to maintain them in any manner or form and disclaims any duty or obligation to either maintain availability of or to update the data. Terms of Agreement 1. All data is provided, as is, without any representation or warranty of any kind, implied, expressed or statutory including, but not limited to, the warranties of non-infringement of third party rights, title, merchantability or fitness for a particular use, freedom from computer virus nor are any such warranties to be implied with respect to the digital data layers furnished hereunder. User is responsible for understanding the accuracy limitations of all digital data layers provided herein, as documented in the accompanying cross-reference files (see SUPPLEMENTAL INFORMATION). Any reproduction or manipulation of the above data must ensure that the coordinate reference system remains intact. 2. Digital data received from the NJDEP may not be reproduced or redistributed without all the metadata provided. 3. Any maps, publications, reports, or other documents produced as a result of this project that utilize this digital data will credit the NJDEP's Geographic Information System (GIS) as the source of the data with the following credit/disclaimer: "This (map/publication/report) was developed using New Jersey Department of Environmental Protection Geographic Information System digital data, but this secondary product has not been verified by NJDEP and is not state-authorized or endorsed." 4. NJDEP makes no warranty that digital data are free of Copyright or Trademark claims or other restrictions or limitations on free use or display. Making a copy of this data may be subject to the copyright of trademark laws.</rights>
+  <encoding></encoding>
+  <crs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>PROJCRS["NAD83 / New Jersey (ftUS)",BASEGEOGCRS["NAD83",DATUM["North American Datum 1983",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4269]],CONVERSION["SPCS83 New Jersey zone (US Survey feet)",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",38.8333333333333,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-74.5,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9999,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",492125,LENGTHUNIT["US survey foot",0.304800609601219],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["US survey foot",0.304800609601219],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["US survey foot",0.304800609601219]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["US survey foot",0.304800609601219]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["United States (USA) - New Jersey - counties of Atlantic; Bergen; Burlington; Camden; Cape May; Cumberland; Essex; Gloucester; Hudson; Hunterdon; Mercer; Middlesex; Monmouth; Morris; Ocean; Passaic; Salem; Somerset; Sussex; Union; Warren."],BBOX[38.87,-75.6,41.36,-73.88]],ID["EPSG",3424]]</wkt>
+      <proj4>+proj=tmerc +lat_0=38.8333333333333 +lon_0=-74.5 +k=0.9999 +x_0=150000 +y_0=0 +datum=NAD83 +units=us-ft +no_defs</proj4>
+      <srsid>1382</srsid>
+      <srid>3424</srid>
+      <authid>EPSG:3424</authid>
+      <description>NAD83 / New Jersey (ftUS)</description>
+      <projectionacronym>tmerc</projectionacronym>
+      <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </crs>
+  <extent>
+    <spatial dimensions="2" maxz="0" maxy="41.35289999999999822" minx="-75.5870000000000033" crs="EPSG:3424" minz="0" maxx="-73.9007000000000005" miny="38.93119999999999692"/>
+    <temporal>
+      <period>
+        <start>2024-12-02T05:00:00Z</start>
+        <end></end>
+      </period>
+    </temporal>
+  </extent>
+</qgis>

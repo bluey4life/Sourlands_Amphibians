@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+checkins.csv
+.streamlit/secrets.toml
+
+# Raw QGIS working files (keep lightweight web layers in data/)
+gis/*.gpkg
+gis/*.zip
+gis/*.qgz
+gis/chanj_*.geojson
+gis/Envr_hab_ls_v3_4_vernalhabitat/
+gis/storage.py

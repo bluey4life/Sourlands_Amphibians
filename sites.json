@@ -1,0 +1,51 @@
+[
+    {
+        "name" : "Stony Brook 3",
+        "type" : "crossing",
+        "latitude" : 40.404286,
+        "longitude" : -74.805813,
+        "notes" : "South of 50 Stony Brook Rd, Hopewell"
+    },
+    {
+        "name" : "Ridge Rd",
+        "type" : "crossing",
+        "latitude" : 40.42867,
+        "longitude" : -74.791798,
+        "notes" : "Slightly north of 61 Ridge Rd, Hopewell "
+    },
+    {
+        "name" : "Mountain Church Rd, Hopewell",
+        "type" : "crossing",
+        "latitude" : 40.412332,
+        "longitude" : -74.800383,
+        "notes" : "Near Stony Brook."
+    },
+    {
+        "name" : "Mountain Rd",
+        "type" : "crossing",
+        "latitude" : 40.421801,
+        "longitude" : -74.804215,
+        "notes" : "Near the Sourland Ecosystem Preserve parking lot."
+    },
+    {
+        "name" : "Snydertown Rd",
+        "type" : "crossing",
+        "latitude" : 40.398471,
+        "longitude" : -74.828753,
+        "notes" : "~70-101 Snydertown"
+    },
+    {
+        "name" : "Hopewell-Amwell Rd",
+        "type" : "crossing",
+        "latitude" : 40.413613,
+        "longitude" : -74.780038,
+        "notes" : "Just south of Hillbilly Hall"
+    },
+    {
+        "name" : "Oracle Pool",
+        "type" : "oracle",
+        "latitude" : 40.419948,
+        "longitude" : -74.787530,
+        "notes" : "Vernal pools near weather station INJHOPEW2"
+    }
+]

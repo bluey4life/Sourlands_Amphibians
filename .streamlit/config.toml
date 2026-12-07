@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#2d6a4f"
+backgroundColor = "#e4efe4"
+secondaryBackgroundColor = "#cfe0d0"
+textColor = "#1a2e20"
+font = "Jost:https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap, sans-serif"
