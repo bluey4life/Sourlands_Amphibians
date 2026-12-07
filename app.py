@@ -2,6 +2,7 @@ import copy
 import json
 import os
 
+import altair as alt
 import folium
 import pandas as pd
 import requests
@@ -41,6 +42,32 @@ ROAD_TRAFFIC_LABELS = {
 }
 
 st.set_page_config(page_title="Sourland Amphibian Forecast", layout="wide")
+
+st.markdown(
+    """
+    <style>
+    /* Keep expander header bars sage green, make expanded info box white */
+    [data-testid="stExpanderDetails"] {
+        background-color: #ffffff;
+        border-radius: 0 0 0.5rem 0.5rem;
+    }
+
+    /* Make opened dropdown option menus white while keeping closed box green */
+    [data-baseweb="popover"] [role="listbox"] {
+        background-color: #ffffff;
+    }
+
+    /* Give the white graphs a clean rounded border matching the table */
+    [data-testid="stVegaLiteChart"] {
+        background-color: #ffffff;
+        border: 1px solid rgba(49, 51, 63, 0.15);
+        border-radius: 0.5rem;
+        overflow: hidden;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 
 @st.cache_data(ttl=600)
@@ -517,7 +544,19 @@ with tab_sites:
             "Conditions": s["reason"],
         })
 
-    st.dataframe(rows, width="stretch", hide_index=True)
+    rows_df = pd.DataFrame(rows)
+    styled_rows = (
+        rows_df.style
+        .set_properties(**{"background-color": "#ffffff"})
+        .format({
+            "Avg Air (°F)": "{:.1f}",
+            "Avg Soil (°F)": "{:.1f}",
+            "Peak (in/hr)": "{:.2f}",
+            "Window Total (in)": "{:.2f}",
+            "Past 24h (in)": "{:.2f}",
+        })
+    )
+    st.dataframe(styled_rows, width="stretch", hide_index=True)
 
     st.subheader("15-Minute Evening Breakdown")
     picked = st.selectbox("Select a site:", site_names)
@@ -531,15 +570,56 @@ with tab_sites:
         "Time": pd.to_datetime(site_data["window_times"]),
         "Rain Rate (in/hr)": site_data["window_rates"],
         "Air Temp (°F)": site_data["window_temps"],
-    }).set_index("Time")
+    })
+
+    max_rain = max(site_data["window_rates"]) if site_data["window_rates"] else 0.0
+    rain_ceiling = max(0.10, round(max_rain * 1.2, 2))
+
+    rain_chart = (
+        alt.Chart(chart_df)
+        .mark_bar(color="#2e7d32")
+        .encode(
+            x=alt.X("Time:T", title=None, axis=alt.Axis(format="%I:%M %p")),
+            y=alt.Y(
+                "Rain Rate (in/hr):Q",
+                title=None,
+                scale=alt.Scale(domain=[0, rain_ceiling]),
+            ),
+            tooltip=[
+                alt.Tooltip("Time:T", title="Time", format="%I:%M %p"),
+                alt.Tooltip("Rain Rate (in/hr):Q", format=".2f"),
+            ],
+        )
+        .properties(height=280)
+        .configure(background="#ffffff", padding=12)
+        .configure_view(fill="#ffffff", strokeWidth=0)
+        .configure_axis(gridColor="#e5e7eb", labelColor="#334155", domainColor="#cbd5e1")
+    )
+
+    temp_chart = (
+        alt.Chart(chart_df)
+        .mark_line(color="#1565c0", strokeWidth=2.5)
+        .encode(
+            x=alt.X("Time:T", title=None, axis=alt.Axis(format="%I:%M %p")),
+            y=alt.Y("Air Temp (°F):Q", title=None, scale=alt.Scale(zero=False)),
+            tooltip=[
+                alt.Tooltip("Time:T", title="Time", format="%I:%M %p"),
+                alt.Tooltip("Air Temp (°F):Q", format=".1f"),
+            ],
+        )
+        .properties(height=280)
+        .configure(background="#ffffff", padding=12)
+        .configure_view(fill="#ffffff", strokeWidth=0)
+        .configure_axis(gridColor="#e5e7eb", labelColor="#334155", domainColor="#cbd5e1")
+    )
 
     c1, c2 = st.columns(2)
     with c1:
         st.caption("Forecast Rain Rate (in/hr, 15-min steps)")
-        st.bar_chart(chart_df["Rain Rate (in/hr)"])
+        st.altair_chart(rain_chart, theme=None, width="stretch")
     with c2:
         st.caption("Forecast Air Temperature (°F, 15-min steps)")
-        st.line_chart(chart_df["Air Temp (°F)"])
+        st.altair_chart(temp_chart, theme=None, width="stretch")
 
 with tab_info:
     st.subheader("Why this tool exists")
